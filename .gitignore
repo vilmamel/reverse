@@ -1,0 +1,9 @@
+# Compiled executable
+reverse
+
+# Generated test files
+output.txt
+long_output.txt
+
+# macOS files
+.DS_Store
